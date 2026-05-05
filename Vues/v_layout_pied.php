@@ -15,7 +15,7 @@
   var m = today.getMinutes();
   m = checkTime(m);
   document.getElementById('time').innerHTML =
-  "Local Time : "+h + ":" + m;
+  "Il est actuellement : "+h + ":" + m;
   var t = setTimeout(startTime, 500);
 }
 function checkTime(i) {
