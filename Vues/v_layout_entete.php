@@ -13,6 +13,7 @@
 
 <link href="/css/netcar.css" rel="stylesheet" type="text/css">
 
+<link href="https://fonts.googleapis.com/css?family=Roboto:400,700" rel="stylesheet">
 
 </head>
 <body>
@@ -25,7 +26,7 @@
 		</div>
 		<div id="version" class="text-success"> 
 			<div> <img src="images/netCar_epingle.png" alt="NetCar_epingle" /> </div>
-			<div> Version : V0 - site initial </div>
+			<div> Version : V1 - site initial + personnalisation de la vue externe </div>
 		</div> 
 			
 	</header>  
@@ -34,8 +35,8 @@
 	<div id="leMenu">
 	    <nav class="">   
                 <ul>  
-                    <li><a href="index.php"> Accueil</a></li>
-                    <li><a href="index.php?controleur=gestionAgence&action=consulterLesAgences">Agences</a></li>
+                    <li><a href="index.php"> Revenir à l'accueil </a></li>
+                    <li><a href="index.php?controleur=gestionAgence&action=consulterLesAgences">Consulter nos agences</a></li>
                 </ul>
             </nav>		
 	</div>
