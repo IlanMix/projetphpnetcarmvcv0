@@ -32,6 +32,7 @@ switch($controleur)
 		}        
 }
 
+
 //import des instructions permettant de construire le pied de page
 include("vues/v_layout_pied.php") ;
 ?>
