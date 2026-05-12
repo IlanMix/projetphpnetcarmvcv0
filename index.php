@@ -29,7 +29,12 @@ switch($controleur)
 	case 'gestionAgence' :
 		{ include("controleurs/c_gestionAgence.php");
 		  break;
-		}        
+		}   
+		    
+	case 'gestionLocation' :
+		{ include("controleurs/c_gestionLocation.php");
+			break;
+		} 
 }
 
 

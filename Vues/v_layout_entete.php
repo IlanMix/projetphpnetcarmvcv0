@@ -37,6 +37,7 @@
                 <ul>  
                     <li><a href="index.php"> Revenir à l'accueil </a></li>
                     <li><a href="index.php?controleur=gestionAgence&action=consulterLesAgences">Consulter nos agences</a></li>
+					<li><a href="index.php?controleur=gestionLocation&action=consulterLesLocations">Consulter les locations</a></li>
                 </ul>
             </nav>		
 	</div>
