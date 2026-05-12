@@ -29,8 +29,14 @@ switch($controleur)
 	case 'gestionAgence' :
 		{ include("controleurs/c_gestionAgence.php");
 		  break;
-		}        
+		}   
+		    
+	case 'gestionLocation' :
+		{ include("controleurs/c_gestionLocation.php");
+			break;
+		} 
 }
+
 
 //import des instructions permettant de construire le pied de page
 include("vues/v_layout_pied.php") ;
